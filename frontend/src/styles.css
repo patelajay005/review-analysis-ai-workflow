@@ -1,0 +1,16 @@
+body{margin:0;font-family:Arial,sans-serif;background:#f5f7fb;color:#172033}
+.container{max-width:1100px;margin:auto;padding:30px}
+header{margin-bottom:25px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:20px}
+.cards div,.panel,.review{background:white;border-radius:12px;padding:18px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.cards b{display:block;font-size:28px}.cards span{color:#667085}
+.panel{margin-bottom:20px}
+input,select,textarea{width:100%;box-sizing:border-box;margin:7px 0;padding:11px;border:1px solid #d0d5dd;border-radius:8px;font:inherit}
+textarea{min-height:100px}
+button{border:0;border-radius:8px;padding:10px 16px;cursor:pointer;background:#172033;color:white}
+button:disabled{opacity:.5}
+.review{margin-bottom:12px}.review-header{display:flex;justify-content:space-between}
+.analysis,.answer{background:#f0f5ff;padding:12px;border-radius:8px}
+.error{background:#ffe4e4;color:#9b1c1c;padding:12px;margin-bottom:15px;border-radius:8px}
+@media(max-width:800px){.grid,.cards{grid-template-columns:1fr}}
